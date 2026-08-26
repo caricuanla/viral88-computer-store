@@ -1,4 +1,4 @@
-# VIRAL88 — Toko Komputer & Periferal
+# VIRAL88 — Toko Komputer, Komponen PC & Aksesori Terlengkap
 
 ![Banner VIRAL88](https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjcquu7oTJezPWRPikx7FXiSzi56sJvU5Xnafk3qWfgfsEqmb7hklf5IM7Pg6MmXTuNNXaC72hAIYiWjkxHKOdCcjMFq9_nozAZb7ER02_LOgJ_zcWFQBUi-6Xc5hJYlFe6QBWVMJVVjJf=s680-w680-h510-rw)
 
