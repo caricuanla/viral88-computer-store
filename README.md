@@ -65,7 +65,7 @@ Selain penjualan produk, VIRAL88 juga menyediakan ragam layanan teknis untuk men
 
 Untuk informasi stok produk, konsultasi harga, atau jadwal perakitan, Anda dapat menghubungi atau mengunjungi toko kami melalui saluran berikut:
 
-* **Alamat:** Jl. Jend. Ahmad Yani, Bakaran Batu, Kec. Rantau Sel., Kab. Labuhanbatu, Sumatera Utara 21418, Indonesia
+* **Alamat:** Viral88 Jl. Jend. Ahmad Yani, Bakaran Batu, Kec. Rantau Sel., Kab. Labuhanbatu, Sumatera Utara 21418, Indonesia
 * **Telepon / WhatsApp:** +62 812-6055-0420
 * **Email:** `[Isi Email Toko]`
 * **Website Resmi:** https://mailkuu.com/viral88/
